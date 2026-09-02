@@ -1,5 +1,7 @@
 # Getting Started
 
+In **1.5.0-rc9**, the navigation item **Channels** opens Channels & profiles (called **Profiles** in 1.4.1). Instructions referring to Profiles use this same workspace.
+
 ## Choose a package
 
 ### macOS 13 or newer
@@ -94,4 +96,10 @@ Once one known signal works, stop the Tuner before giving that same radio to a p
 
 ---
 
-Checked against GP-SDR 1.4.1. Source: [GPSDRApp.swift](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/macos/GPSDRApp.swift), [INSTALL.md](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/Docs/INSTALL.md).
+1.4.1 baseline source: [GPSDRApp.swift](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/macos/GPSDRApp.swift), [INSTALL.md](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/Docs/INSTALL.md).
+
+## Installing the current release candidate
+
+The repository now also publishes **1.5.0-rc9**, with [Band monitor](Band-Monitor), [Analyze/Schedule](Analyze-and-Schedule), and [Local intelligence](Local-Intelligence). Use the explicitly labeled rc9 assets from Releases rather than assuming the latest-stable link selects them. In the package commands above, substitute the actual downloaded version’s filename. Stop analysis and capture before replacing the app, retain the data backup, and verify Version after restarting.
+
+Current additions checked against [1.5.0-rc9](https://github.com/DragonKeeperAlex/GP-SDR/blob/715de3b/Docs/RELEASE_NOTES_1.5.0-rc9.md) and its [interface source](https://github.com/DragonKeeperAlex/GP-SDR/blob/715de3b/server/web/index.html).
