@@ -9,9 +9,11 @@ Intel (`x86_64`) ZIP. Drag **GP-SDR.app** to Applications. Public builds are
 ad-hoc signed rather than Apple-notarized, so the first launch may require
 Control-clicking the app and selecting **Open**.
 
-The native app launches its own local receiver service and prevents idle system
-sleep while a receiver, Mapper job, or P25 session is active. Display sleep is
-still allowed.
+The native app launches its own receiver service and prevents idle system
+sleep while the app is open. Display sleep is still allowed; quitting releases
+the assertion. It serves a token-protected LAN console on a dynamically chosen
+port. See [Remote and Settings](Remote-and-Settings) for the distinction from
+the command-line server’s loopback default.
 
 ### Windows 10 or 11
 
@@ -20,19 +22,28 @@ Extract the complete x86_64 ZIP and keep its files together. Run
 exact SDR interface; follow the Hardware page rather than replacing drivers on
 unrelated USB devices.
 
+For an always-on Windows receiver, follow [Linux and Windows Server
+Setup](Server-Setup-Linux-and-Windows). It covers Task Scheduler, a persistent
+token, private-network firewall access, updates, logs, and backups.
+
 ### Debian or Ubuntu
 
 Install the package matching the computer:
 
 ```bash
-sudo apt install ./gp-sdr_1.1.1_amd64.deb
+sudo apt install ./gp-sdr_1.4.1_amd64.deb
 # 64-bit ARM:
-sudo apt install ./gp-sdr_1.1.1_arm64.deb
+sudo apt install ./gp-sdr_1.4.1_arm64.deb
 sudo systemctl enable --now gp-sdr
 ```
 
 Open `http://127.0.0.1:8073/`. The service binds to this computer only by
 default.
+
+Continue with [Linux and Windows Server
+Setup](Server-Setup-Linux-and-Windows) before enabling LAN access. Optional
+decoders and transcription are covered separately in [Optional
+Components](Optional-Components).
 
 ## First-run checklist
 
@@ -74,3 +85,13 @@ A strong broadcast FM station is the best initial test because it separates
 basic hardware/audio problems from trunking or decoder configuration. If it is
 not intelligible in GP-SDR, fix receiver ownership, antenna, gain, sample rate,
 squelch, and audio before attempting P25.
+
+## Confirm the version and choose the next task
+
+Download packages from [GitHub Releases](https://github.com/DragonKeeperAlex/GP-SDR/releases) and check **Settings → Build → Version** after installation. This guide targets 1.4.1. Keep the previous application and a stopped-service backup of your data when updating.
+
+Once one known signal works, stop the Tuner before giving that same radio to a profile, Mapper, or P25. Continue with [Profiles](Profiles-and-Mixer), [Mapper](Mapper-Discovery-and-Identify), or [P25](P25-and-Decoders). On a phone, scroll the bottom navigation to reach all workspaces.
+
+---
+
+Checked against GP-SDR 1.4.1. Source: [GPSDRApp.swift](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/macos/GPSDRApp.swift), [INSTALL.md](https://github.com/DragonKeeperAlex/GP-SDR/blob/26501f8/Docs/INSTALL.md).
