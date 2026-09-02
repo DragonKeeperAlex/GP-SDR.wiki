@@ -1,8 +1,10 @@
 # GP-SDR user guide
 
-This wiki covers **GP-SDR 1.4.1**, checked against the released source on September 2, 2026. GP-SDR brings tuning, scanning, P25 trunk following, optional digital decoders, multi-receiver mapping, recordings, and offline transcription into one console. It also includes a guarded, local-only HackRF WAV transmit workspace; receive workflows do not transmit.
+**Current coverage: 1.5.0-rc9 release candidate, plus the 1.4.1 baseline.** Use [What’s New](Whats-New) to compare versions. The release candidate is not a final 1.5 release.
 
-[Download GP-SDR](https://github.com/DragonKeeperAlex/GP-SDR/releases/latest) · [What changed and how to use it](Whats-New) · [Troubleshooting](Troubleshooting-and-Limits)
+This wiki was checked against the published source through **1.5.0-rc9** on September 2, 2026. GP-SDR brings tuning, scanning, P25 trunk following, optional digital decoders, multi-receiver mapping, recordings, and offline transcription into one console. It also includes a guarded, local-only HackRF WAV transmit workspace; receive workflows do not transmit.
+
+[Download GP-SDR and release candidates](https://github.com/DragonKeeperAlex/GP-SDR/releases) · [What changed and how to use it](Whats-New) · [Troubleshooting](Troubleshooting-and-Limits)
 
 ## First successful session
 
@@ -28,11 +30,15 @@ This wiki covers **GP-SDR 1.4.1**, checked against the released source on Septem
 | Operate from a phone or another computer | [Remote and Settings](Remote-and-Settings) |
 | Set up an always-on Linux or Windows host | [Server Setup](Server-Setup-Linux-and-Windows) |
 | Prepare HackRF audio-file transmission | [Transmit](Transmit) |
+| Monitor a whole fitting channel bank with independent audio | [Band Monitor](Band-Monitor) |
+| Collect now, analyze later, or alternate timed phases | [Analyze and Schedule](Analyze-and-Schedule) |
+| Configure a local model and confirmed examples | [Local Intelligence](Local-Intelligence) |
+| Try standalone Android HackRF USB reception | [Android Preview](Android-Preview) |
 
 ## Know what a result proves
 
 A spectrum peak proves RF energy. A decoder candidate suggests which tool to try. Valid frames provide protocol evidence; intelligible unencrypted audio provides voice evidence. An automatic label or transcript can be wrong. Encrypted traffic is identified and skipped, never decrypted.
 
-Optional decoders need their executables and dependencies installed. Phone/tablet browser access operates the receiver attached to the host computer; it is not a standalone mobile USB driver. See [What’s New](Whats-New) for release-specific evidence and remaining limits.
+Optional decoders need their executables and dependencies installed. Phone/tablet browser access operates the receiver attached to the host computer. The separate [Android preview](Android-Preview) has experimental HackRF USB support and is not included in the desktop release downloads. See [What’s New](Whats-New) for release-specific evidence and remaining limits.
 
 The source repository includes a matching `Wiki/` copy for maintenance. [Source and credits](https://github.com/DragonKeeperAlex/GP-SDR/blob/main/THIRD_PARTY.md).
