@@ -1,4 +1,10 @@
-# What’s new through GP-SDR 1.5.0-rc9
+# What’s new
+
+## 1.5.0-rc34 Pi maintenance candidate
+
+See [Pi maintenance rc34](Pi-Maintenance-rc34) for the latest tested audio and
+receiver-control fixes, upgrade instructions and explicit remaining limitations.
+Older sections below describe earlier versions, not complete current acceptance.
 
 ## 1.5.0-rc9 release candidate
 

@@ -22,4 +22,6 @@
 - [Transmit](Transmit)
 - [Troubleshooting](Troubleshooting-and-Limits)
 
+[Pi maintenance rc34](Pi-Maintenance-rc34)
+
 [Downloads](https://github.com/DragonKeeperAlex/GP-SDR/releases) · [Credits](https://github.com/DragonKeeperAlex/GP-SDR/blob/main/THIRD_PARTY.md)
